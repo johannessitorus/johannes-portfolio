@@ -176,6 +176,16 @@ export const portfolio = {
       image: "/images/portofolio/freecodecamp-python.png",
     },
     {
+      id: "oracle-oci-foundations",
+      provider: "Oracle",
+      title: "Oracle Cloud Infrastructure Certified Foundations Associate",
+      issued: "2026-11-24",
+      expires: "2028-11-24",
+      type: "Professional Certification",
+      credentialUrl: "",
+      image: "/images/portofolio/oracle-oci-foundations.webp",
+    },
+    {
       id: "freecodecamp-relational-database",
       provider: "freeCodeCamp",
       title: "Relational Database",
