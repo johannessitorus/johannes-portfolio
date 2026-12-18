@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import PreviewImage from "./PreviewImage";
 
 export default function ProjectGallery({ images = [] }) {
   const [selection, setSelection] = useState({
@@ -15,7 +16,7 @@ export default function ProjectGallery({ images = [] }) {
       : 0;
 
   if (images.length === 0) {
-    return null;
+    return <p className="text-sm text-accent">No project screenshots are available.</p>;
   }
 
   const activeImage = images[activeIndex];
@@ -23,18 +24,19 @@ export default function ProjectGallery({ images = [] }) {
   return (
     <section className="space-y-5">
       {/* Main Image */}
-      <div className="flex min-h-[300px] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-surface p-6 sm:p-10">
-        <img
+      <div className="overflow-hidden rounded-xl border border-white/10">
+        <PreviewImage
+          key={activeImage.src}
           src={activeImage.src}
           alt={activeImage.alt}
-          className="max-h-[650px] w-full object-contain"
+          highPriority={activeIndex === 0}
         />
       </div>
 
       {/* Image Counter */}
-      <p className="text-center font-mono text-xs text-accent">
+      <p aria-live="polite" className="text-center font-mono text-xs text-accent">
         {activeIndex + 1} / {images.length}
-        {activeImage.label && ` — ${activeImage.label}`}
+        {activeImage.label && ` · ${activeImage.label}`}
       </p>
 
       {/* Thumbnails */}
@@ -55,7 +57,7 @@ export default function ProjectGallery({ images = [] }) {
               className={`overflow-hidden rounded-xl border text-left transition-colors ${
                 activeIndex === index
                   ? "border-primary bg-surface"
-                  : "border-white/10 bg-background hover:border-accent/50"
+                  : "border-accent/70 bg-background hover:border-accent"
               }`}
             >
               <div className="flex h-36 items-center justify-center bg-background p-3 sm:h-44">

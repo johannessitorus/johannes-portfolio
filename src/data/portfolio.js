@@ -6,13 +6,10 @@ export const portfolio = {
   github: "https://github.com/johannessitorus",
 
   shortBio:
-    "Information Technology student exploring software development, practical projects, and continuous learning.",
+    "My projects include academic project management software and Android app testing with Appium.",
 
   about:
-    "I am Johannes Christian Pratama Sitorus, a Diploma III (D3) Information Technology student with a strong interest in technology and software development. " +
-    "I am continuously expanding my knowledge through academic learning, practical projects, and professional development programs. " +
-    "I enjoy exploring new technologies, understanding how systems work, and applying what I learn to solve real-world problems. " +
-    "Through this portfolio, I share my learning journey, projects, and certifications as I continue developing my technical skills and professional experience.",
+    "I study Information Technology at the Institute of Technology Del. My projects include a system for managing academic submissions and reviews, and automated tests for the Agaminong Android app.",
 
   education: {
     program: "D3 Teknologi Informasi",
@@ -98,192 +95,69 @@ export const portfolio = {
 
   projects: [
     {
-      slug: "cafe-management",
-      title: "Café Management Platform",
+      slug: "critic-agent-self-debugging",
+      title: "Critic Agent Mechanism for self-Debugging",
       description:
-        "A multi-component café application featuring mobile ordering, table reservations, payment integration, and an administrative dashboard.",
+        "A research project that verifies LLM-generated Laravel CRUD controllers using static analysis and automated tests, then feeds failure evidence back to the model for code revision.",
+      category: "AI & Software Engineering",
+      technologies: ["Python", "Qwen2.5-7B", "Ollama", "Laravel", "PHPUnit", "Docker"],
+      images: [
+        {
+          src: "/images/projects/critic_agent/web_pemasaran.png",
+          alt: "Critic Agent project website",
+          label: "Project Website",
+        },
+        {
+          src: "/images/projects/critic_agent/demo.png",
+          alt: "Critic Agent demonstration",
+          label: "Demo",
+        },
+      ],
+      github: "https://github.com/josuaajait/tugas_akhir_kel_3",
+      repositoryUrl: "https://github.com/josuaajait/tugas_akhir_kel_3",
+      demo: "",
+    },
+    {
+      slug: "oil-palm-ripeness-detection",
+      title: "Oil Palm Ripeness Detection",
+      description:
+        "A cross-domain object detection benchmark comparing RF-DETR, YOLO11, and YOLOv8 for oil palm fresh fruit bunch ripeness across mill and plantation datasets.",
+      category: "Computer Vision",
+      status: "INPROGRESS",
+      technologies: ["Python", "PyTorch", "RF-DETR", "YOLO11", "YOLOv8", "Google Colab"],
+      images: [],
+      github: "https://github.com/GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo",
+      repositoryUrl: "https://github.com/GabeSimanjuntak/benchmark-tbs-rf-detr-vs-yolo",
+      demo: "",
+    },
+    {
+      slug: "giliran",
+      title: "GILIRAN",
+      description:
+        "An employee shift scheduling and handover management system with shift swap requests, conflict validation, supervisor approvals, and handover reports.",
       category: "Full Stack",
-      technologies: [
-        "Flutter",
-        "Dart",
-        "React",
-        "Laravel",
-        "PHP",
-        "Go",
-        "Docker Compose",
-      ],
+      technologies: ["React", "TypeScript", "Tailwind CSS", "Laravel", "PostgreSQL", "Playwright"],
       images: [
         {
-          src: "/images/projects/cafe-management/admin-dashboard.png",
-          alt: "Admin dashboard of the café management platform",
-          label: "Admin Dashboard",
+          src: "/images/projects/GILIRAN/loginpage.png",
+          alt: "GILIRAN - Login Page",
+          label: "Login Page",
         },
         {
-          src: "/images/projects/cafe-management/user-login.png",
-          alt: "User login screen of the café management platform",
-          label: "User Login",
-        },
-        {
-          src: "/images/projects/cafe-management/user-dashboard.png",
-          alt: "User dashboard of the café management platform",
-          label: "User Dashboard",
-        },
-      ],
-      github:
-        "https://github.com/johannessitorus/proyek_akhir_II",
-      repositoryUrl:
-        "https://github.com/johannessitorus/proyek_akhir_II",
-      visibility: "private",
-      demo: "",
-    },
-
-    {
-      slug: "student-organization-management",
-      title: "Student Organization Management",
-      description:
-        "A mobile-based student organization management application with organization registration, event management, announcements, and role-based access.",
-      category: "Mobile Development",
-      technologies: [
-        "Flutter",
-        "Dart",
-        "Laravel",
-        "PHP",
-      ],
-      images: [
-        {
-          src: "/images/projects/student-organization/login.png",
-          alt: "Login screen of the UMKM mobile application",
-          label: "Login",
-        },
-        {
-          src: "/images/projects/student-organization/dashboard-mahasiswa.png",
-          alt: "Student dashboard of the UMKM mobile application",
-          label: "Student Dashboard",
-        },
-        {
-          src: "/images/projects/student-organization/dashboard-pengurus.png",
-          alt: "Organization management dashboard of the UMKM mobile application",
-          label: "Organization Dashboard",
-        },
-        {
-          src: "/images/projects/student-organization/dashboard-admin.png",
-          alt: "Administrator dashboard of the UMKM mobile application",
-          label: "Admin Dashboard",
-        },
-      ],
-      github:
-        "https://github.com/johannessitorus/UMKM",
-      repositoryUrl:
-        "https://github.com/johannessitorus/UMKM",
-      visibility: "private",
-      demo: "",
-    },
-
-    {
-      slug: "sipa-academic-management",
-      title: "SIPA — Academic Project Management",
-      description:
-        "A web-based academic project management system supporting title submissions, supervision requests, document reviews, and role-based dashboards.",
-      category: "Web Development",
-      technologies: [
-        "Laravel",
-        "PHP",
-        "Blade",
-      ],
-      images: [
-        {
-          src: "/images/projects/sipa/home.png",
-          alt: "Home page of the SIPA academic management system",
+          src: "/images/projects/GILIRAN/home.png",
+          alt: "GILIRAN - Home Page",
           label: "Home Page",
         },
+        {
+          src: "/images/projects/GILIRAN/kelola.png",
+          alt: "GILIRAN - Kelola Usaha",
+          label: "Kelola Usaha",
+        },
       ],
-      github:
-        "https://github.com/johannessitorus/PA-1-SIPA",
-      repositoryUrl:
-        "https://github.com/johannessitorus/PA-1-SIPA",
-      visibility: "public",
+      github: "https://github.com/johannessitorus/GILIRAN",
+      repositoryUrl: "https://github.com/johannessitorus/GILIRAN",
       demo: "",
     },
-
-{
-  slug: "agaminong-mobile-testing",
-  title: "Agaminong — Mobile Automation Testing",
-  description:
-    "Android mobile application automated functional testing using Appium and WebdriverIO. Implemented Page Object Model (POM) with test scenarios covering registration, login, logout, table reservations, live music, ordering, order history, profile management, menu browsing, and reviews.",
-  category: "Software Quality Assurance",
-  technologies: [
-    "Appium",
-    "WebdriverIO",
-    "JavaScript",
-    "Mocha",
-    "UiAutomator2",
-    "Page Object Model",
-  ],
-  images: [
-    {
-      src: "/images/projects/agaminong-testing/login.jpg",
-      alt: "Appium automated login test execution",
-      label: "Login Testing",
-    },
-    {
-      src: "/images/projects/agaminong-testing/register.jpg",
-      alt: "Appium automated registration test execution",
-      label: "Registration Testing",
-    },
-    {
-      src: "/images/projects/agaminong-testing/logout.jpg",
-      alt: "Appium automated logout test execution",
-      label: "Logout Testing",
-    },
-    {
-      src: "/images/projects/agaminong-testing/reservasi_meja.png",
-      alt: "Automated table reservation test execution",
-      label: "Table Reservation",
-    },
-    {
-      src: "/images/projects/agaminong-testing/livemusic.jpg",
-      alt: "Automated live music feature test execution",
-      label: "Live Music",
-    },
-    {
-      src: "/images/projects/agaminong-testing/membuatpesanan.jpg",
-      alt: "Automated food ordering test execution",
-      label: "Food Ordering",
-    },
-    {
-      src: "/images/projects/agaminong-testing/melihatriwayatpesanan.png",
-      alt: "Automated order history test execution",
-      label: "Order History",
-    },
-    {
-      src: "/images/projects/agaminong-testing/editprofil.jpg",
-      alt: "Automated profile update test execution",
-      label: "Edit Profile",
-    },
-    {
-      src: "/images/projects/agaminong-testing/viewprofil.jpg",
-      alt: "Automated view profile test execution",
-      label: "View Profile",
-    },
-    {
-      src: "/images/projects/agaminong-testing/lihatmenu.jpg",
-      alt: "Automated menu browsing test execution",
-      label: "Menu Browsing",
-    },
-    {
-      src: "/images/projects/agaminong-testing/ulasan.jpg",
-      alt: "Automated review feature test execution",
-      label: "Review Testing",
-    },
-  ],
-  github:
-    "https://github.com/johannessitorus/agaminong-appium-automation-tests",
-  repositoryUrl:
-    "https://github.com/johannessitorus/agaminong-appium-automation-tests",
-  visibility: "public",
-  demo: "",
-},
-
   ],
 
   // ===========================
@@ -291,6 +165,26 @@ export const portfolio = {
   // ===========================
 
   certifications: [
+    {
+      id: "freecodecamp-python",
+      provider: "freeCodeCamp",
+      title: "Python",
+      issued: "2026-11-26",
+      type: "Developer Certification",
+      credentialUrl:
+        "https://freecodecamp.org/certification/fcc-876e5dc5-9c5c-4029-8f5e-c9d36b1387ed/python-v9",
+      image: "/images/portofolio/freecodecamp-python.png",
+    },
+    {
+      id: "freecodecamp-relational-database",
+      provider: "freeCodeCamp",
+      title: "Relational Database",
+      issued: "2026-11-16",
+      type: "Developer Certification",
+      credentialUrl:
+        "https://freecodecamp.org/certification/fcc-876e5dc5-9c5c-4029-8f5e-c9d36b1387ed/relational-databases-v9",
+      image: "/images/portofolio/freecodecamp-relationaldatabase.png",
+    },
     {
       id: "oracle-agentic-ai",
       provider: "Oracle",

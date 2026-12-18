@@ -30,18 +30,14 @@ export default function Projects() {
     <div className="page-reveal space-y-12">
 
       {/* Page Header */}
-      <section className="hero-animate pt-8">
-        <p className="mb-5 font-mono text-xs uppercase tracking-[0.25em] text-accent">
-          02 / Projects
-        </p>
-
+      <section className="pt-8">
         <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl lg:text-6xl">
           Selected Projects
           <span className="text-accent">.</span>
         </h1>
 
-        <p className="mt-6 max-w-2xl font-mono text-sm leading-8 text-accent">
-          A collection of my work and GitHub repositories.
+        <p className="mt-6 max-w-2xl leading-7 text-accent">
+          Research and software development projects, with links to their repositories.
         </p>
 
         <div className="mt-10 h-px bg-white/10" />

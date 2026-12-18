@@ -46,7 +46,7 @@ const socials = [
                 rel="noopener noreferrer"
                 aria-label={label}
                 title={label}
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-surface text-accent transition-colors hover:border-accent/60 hover:text-primary"
+                className="flex size-11 items-center justify-center rounded-lg border border-accent/70 bg-surface text-accent transition-colors hover:border-accent hover:text-primary"
               >
                 <Icon size={18} />
               </a>

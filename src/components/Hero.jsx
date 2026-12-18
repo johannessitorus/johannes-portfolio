@@ -11,8 +11,8 @@ export default function Hero() {
 
         <div className="mb-7 flex items-center gap-3">
           <span className="h-px w-8 bg-accent" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-accent">
-            Personal Portfolio
+          <span className="text-sm text-accent">
+            Information Technology at {portfolio.education.institution}
           </span>
         </div>
 
@@ -22,10 +22,6 @@ export default function Hero() {
             Pratama Sitorus.
           </span>
         </h1>
-
-        <p className="mt-7 max-w-lg font-mono text-base leading-8 text-accent">
-        {portfolio.headline}
-        </p>
 
         <p className="mt-4 max-w-lg text-sm leading-7 text-accent/80 sm:text-base">
         {portfolio.shortBio}
@@ -38,7 +34,6 @@ export default function Hero() {
             className="inline-flex items-center gap-3 rounded-md bg-primary px-6 py-3.5 text-sm font-medium text-background hover:bg-accent"
           >
             View Projects
-            <span aria-hidden="true">↗</span>
           </Link>
 
           <a
@@ -51,13 +46,6 @@ export default function Hero() {
             <span aria-hidden="true">↗</span>
           </a>
 
-        </div>
-
-        <div className="mt-14 flex items-center gap-3">
-          <span className="h-2 w-2 rounded-full bg-accent" />
-          <p className="font-mono text-xs text-accent">
-            Welcome to my portfolio
-          </p>
         </div>
 
       </div>
@@ -78,6 +66,9 @@ export default function Hero() {
             <img
             src={portfolio.profileImage}
             alt={`Portrait of ${portfolio.name}`}
+            width={780}
+            height={1040}
+            fetchPriority="high"
             className="h-full w-full object-cover object-center"
             />
         ) : (
@@ -87,10 +78,6 @@ export default function Hero() {
         )}
 
         </div>
-
-          <div className="absolute bottom-5 right-5 rounded-md border border-white/10 bg-background px-4 py-2 font-mono text-xs text-accent">
-            Hi There
-          </div>
 
         </div>
 

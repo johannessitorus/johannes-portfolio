@@ -46,59 +46,15 @@ const contacts = [
   return (
     <div className="page-reveal space-y-12">
       <section className="pt-8">
-        <p className="mb-5 font-mono text-xs uppercase tracking-widest text-accent">
-          04 / Contact
-        </p>
-
         <h1 className="text-4xl font-bold text-primary sm:text-5xl lg:text-6xl">
-          Get In Touch
-          <span className="text-accent">.</span>
+          Contact
         </h1>
-
-        <p className="mt-6 max-w-2xl font-mono text-sm leading-8 text-accent">
-          Feel free to connect with me through my social
-          platforms and explore my work.
-        </p>
 
         <div className="mt-10 h-px bg-white/10" />
       </section>
 
-      <section className="grid gap-12 lg:grid-cols-2 lg:gap-20">
-        <div className="space-y-6">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent">
-            Let's Connect
-          </p>
-
-          <h2 className="text-3xl font-semibold text-primary">
-            Connect with me
-            <span className="text-accent">.</span>
-          </h2>
-
-          <p className="max-w-md text-sm leading-8 text-accent">
-            Explore my projects, follow my learning journey,
-            or connect with me through the platforms below.
-          </p>
-
-          <div className="border-t border-white/10 pt-6">
-            <p className="mb-2 font-mono text-xs text-accent">
-              Name
-            </p>
-            <p className="text-sm text-primary">
-              {portfolio.name}
-            </p>
-          </div>
-
-          <div className="border-t border-white/10 pt-6">
-            <p className="mb-2 font-mono text-xs text-accent">
-              Education
-            </p>
-            <p className="text-sm text-primary">
-              {portfolio.headline}
-            </p>
-          </div>
-        </div>
-
-        <div className="space-y-4">
+      <section aria-label="Contact channels">
+        <div className="grid gap-4 md:grid-cols-2">
           {availableContacts.map(
             ({ label, username, href, Icon }) => (
               <a
@@ -126,12 +82,12 @@ const contacts = [
                   </p>
                 </div>
 
-                <span
+                {label !== "Email" && <span
                   aria-hidden="true"
                   className="text-lg text-accent transition-transform duration-200 group-hover:-translate-y-1 group-hover:translate-x-1"
                 >
                   ↗
-                </span>
+                </span>}
               </a>
             )
           )}

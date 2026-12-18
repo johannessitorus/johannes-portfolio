@@ -48,61 +48,6 @@ button, a {
   }
 }
 
-/* Hero animations */
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero-animate {
-  animation: fadeInUp 700ms ease-out both;
-}
-
-.hero-animate-delay {
-  animation: fadeInUp 900ms ease-out 150ms both;
-}
-
-/* Accessibility */
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-animate,
-  .hero-animate-delay {
-    animation: none;
-  }
-}
-
-/* About & Skills */
-
-@keyframes softReveal {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.skills-reveal {
-  animation: softReveal 650ms ease-out both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .skills-reveal {
-    animation: none;
-  }
-}
-
 /* Global UI refinements */
 
 html {
@@ -128,8 +73,14 @@ img {
   max-width: 100%;
 }
 
-button {
+button,
+a[href] {
   cursor: pointer;
+}
+
+button:active,
+a[href]:active {
+  text-decoration: underline;
 }
 
 button:disabled {
@@ -150,8 +101,16 @@ button:disabled {
   }
 }
 
-.page-reveal {
-  animation: revealUp 600ms ease-out both;
+@media (prefers-reduced-motion: no-preference) {
+  .page-reveal,
+  .hero-animate,
+  .hero-animate-delay {
+    animation: revealUp 400ms ease-out both;
+  }
+
+  .hero-animate-delay {
+    animation-delay: 100ms;
+  }
 }
 
 /* Respect user accessibility preferences */

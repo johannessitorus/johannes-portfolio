@@ -34,3 +34,8 @@ dist-ssr
 # Temporary files
 *.tmp
 *.bak
+
+# Local AI development tools
+.codex/
+anti-slop/
+AGENTS.md

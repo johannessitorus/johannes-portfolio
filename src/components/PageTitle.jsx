@@ -1,6 +1,7 @@
 
 import { useEffect } from "react";
 import { useLocation } from "react-router";
+import { portfolio } from "../data/portfolio";
 
 const pageTitles = {
   "/": "Home",
@@ -14,9 +15,12 @@ export default function PageTitle() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const page = pathname.startsWith("/projects/")
-      ? "Project Details"
-      : pageTitles[pathname] || "Page Not Found";
+    const path = pathname.replace(/\/+$/, "") || "/";
+    const slug = path.match(/^\/projects\/([^/]+)$/i)?.[1];
+    const project = portfolio.projects.find((item) => item.slug === slug);
+    const page = slug
+      ? project?.title || "Project Not Found"
+      : pageTitles[path.toLowerCase()] || "Page Not Found";
 
     document.title =
       `${page} | Johannes Christian Pratama Sitorus`;

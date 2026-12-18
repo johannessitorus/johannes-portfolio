@@ -7,9 +7,10 @@ export default function ProjectCard({ project }) {
   const previewAlt =
     project.images?.[0]?.alt ||
     `Preview of ${project.title}`;
+  const isPrivate = project.visibility === "private";
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-accent/50">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-accent/50">
       <div className="flex aspect-video items-center justify-center overflow-hidden bg-background">
         {previewImage ? (
           <img
@@ -18,6 +19,10 @@ export default function ProjectCard({ project }) {
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
+        ) : project.status ? (
+          <span className="font-mono text-sm font-semibold tracking-widest text-accent">
+            {project.status}
+          </span>
         ) : (
           <span
             aria-hidden="true"
@@ -34,7 +39,7 @@ export default function ProjectCard({ project }) {
             {project.category}
           </p>
 
-          {project.visibility === "private" && (
+          {isPrivate && (
             <span className="rounded-full border border-white/15 px-2.5 py-1 font-mono text-[10px] text-accent">
               Private Repository
             </span>
@@ -42,7 +47,12 @@ export default function ProjectCard({ project }) {
         </div>
 
         <h2 className="mb-3 text-xl font-semibold leading-snug text-primary">
-          {project.title}
+          <Link
+            to={`/projects/${project.slug}`}
+            className="inline-flex min-h-11 items-center underline decoration-accent/70 underline-offset-4 hover:decoration-primary after:absolute after:inset-0 after:z-10 after:cursor-pointer focus-visible:after:rounded-xl focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-accent"
+          >
+            {project.title}
+          </Link>
         </h2>
 
         <p className="mb-6 text-sm leading-7 text-accent">
@@ -62,25 +72,18 @@ export default function ProjectCard({ project }) {
           </div>
         )}
 
-        <div className="mt-auto flex flex-wrap items-center gap-5 border-t border-white/10 pt-5">
-          <Link
-            to={`/projects/${project.slug}`}
-            className="text-sm font-medium text-primary hover:text-accent"
-          >
-            View Details ↗
-          </Link>
-
-          {project.github && (
+        {!isPrivate && project.github && (
+          <div className="mt-auto border-t border-white/10 pt-2">
             <a
               href={project.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-accent hover:text-primary"
+              className="relative z-20 inline-flex min-h-11 items-center gap-2 text-sm text-accent hover:text-primary"
             >
-              GitHub ↗
+              GitHub <span aria-hidden="true">↗</span>
             </a>
-          )}
-        </div>
+          </div>
+        )}
       </div>
     </article>
   );

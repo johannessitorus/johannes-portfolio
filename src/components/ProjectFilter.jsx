@@ -15,10 +15,10 @@ export default function ProjectFilter({
             type="button"
             onClick={() => onCategoryChange(category)}
             aria-pressed={isActive}
-            className={`rounded-md border px-5 py-2.5 font-mono text-xs transition-colors ${
+            className={`min-h-11 rounded-md border px-5 py-2.5 font-mono text-xs transition-colors ${
               isActive
                 ? "border-primary bg-primary text-background"
-                : "border-white/15 bg-transparent text-accent hover:border-accent hover:text-primary"
+                : "border-accent/70 bg-transparent text-accent hover:border-accent hover:text-primary"
             }`}
           >
             {category}

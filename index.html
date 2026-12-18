@@ -5,6 +5,16 @@
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script>
+    if (location.pathname === "/") {
+      const portrait = document.createElement("link");
+      portrait.rel = "preload";
+      portrait.as = "image";
+      portrait.href = "/images/profile.jpg";
+      portrait.fetchPriority = "high";
+      document.head.append(portrait);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Johannes Christian Pratama Sitorus | Portfolio</title>

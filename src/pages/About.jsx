@@ -74,7 +74,6 @@ export default function About() {
               className="inline-flex items-center gap-3 rounded-md bg-primary px-6 py-3 text-sm font-medium text-background hover:bg-accent"
             >
               View Projects
-              <span aria-hidden="true">↗</span>
             </Link>
 
             <a

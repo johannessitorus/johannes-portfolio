@@ -93,10 +93,10 @@ export default function CertificationCard({
           {image && (
             <button
               type="button"
-              onClick={() => onPreview(certification)}
-              className="text-sm font-medium text-primary hover:text-accent"
+              onClick={(event) => onPreview(certification, event.currentTarget)}
+              className="inline-flex min-h-11 items-center text-sm font-medium text-primary hover:text-accent"
             >
-              View Certificate ↗
+              Preview certificate
             </button>
           )}
 
@@ -105,7 +105,7 @@ export default function CertificationCard({
               href={credentialUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm text-accent hover:text-primary"
+              className="inline-flex min-h-11 items-center gap-2 text-sm text-accent hover:text-primary"
             >
               Verify
               <ExternalLink size={14} />

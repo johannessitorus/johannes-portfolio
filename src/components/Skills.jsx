@@ -4,7 +4,7 @@ import { portfolio } from "../data/portfolio";
 
 export default function Skills() {
   return (
-    <section className="skills-reveal pb-12">
+    <section className="pb-12">
 
       {/* Section Header */}
       <div className="mb-12">
